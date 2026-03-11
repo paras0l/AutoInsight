@@ -1,0 +1,60 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Signing config
+*.jks
+*.keystore
+
+# NDK
+obj/
+
+# IntelliJ
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Other tool directories
+.opencode/
+.sisyphus/
+
+# Build logs
+build.log
+build_output.log

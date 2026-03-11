@@ -1,0 +1,3325 @@
+{
+  "version": "2.6",
+  "children": [
+    {
+      "type": "frame",
+      "id": "o1yrM",
+      "x": 0,
+      "y": 0,
+      "name": "AutoHub Home Screen",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "KLXDf",
+          "name": "statusBar",
+          "width": "fill_container",
+          "height": 44,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "5oPA9",
+              "name": "time",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "XRZUW",
+              "name": "rightIcons",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "6LSK0",
+                  "name": "signal",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "signal_cellular_alt",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "6hdWj",
+                  "name": "wifi",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "liXUv",
+                  "name": "battery",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "battery_full",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ligeV",
+          "name": "header",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "0N6PM",
+              "name": "logo",
+              "fill": "#FF6B35",
+              "content": "AutoHub",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "Niuhd",
+              "name": "searchBox",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "#F5F5F5",
+              "cornerRadius": 20,
+              "gap": 8,
+              "padding": [
+                0,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "aFt0x",
+                  "name": "searchIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "F9yYL",
+                  "name": "searchText",
+                  "fill": "#999999",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "搜索车型、资讯、帖子...",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0H5W0",
+          "name": "bannerArea",
+          "width": "fill_container",
+          "height": 160,
+          "layout": "vertical",
+          "padding": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "BQ37i",
+              "name": "bannerFrame",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "linear-gradient(135deg, #FF6B35 0%, #FF8C5A 100%)",
+              "cornerRadius": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "5B9as",
+                  "name": "bannerContent",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uo6Ho",
+                      "name": "bannerTitle",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "新能源购车季",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 24,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1Nb1Z",
+                      "name": "bannerSubtitle",
+                      "fill": "rgba(255,255,255,0.9)",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "享万元补贴，点击了解详情",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5xiH5",
+          "name": "quickEntrance",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "padding": [
+            20,
+            24
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "jW6MW",
+              "name": "entrance1",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "lCFoJ",
+                  "name": "entIcon1",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "directions_car",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "hzMsp",
+                  "name": "entText1",
+                  "fill": "#333333",
+                  "content": "选车",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GphHl",
+              "name": "entrance2",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "Vz6Ei",
+                  "name": "entIcon2",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "request_quote",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "vpuBE",
+                  "name": "entText2",
+                  "fill": "#333333",
+                  "content": "询价",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2b2V1",
+              "name": "entrance3",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "0WJLE",
+                  "name": "entIcon3",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "forum",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "3lD00",
+                  "name": "entText3",
+                  "fill": "#333333",
+                  "content": "社区",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CPlKG",
+              "name": "entrance4",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "vWwos",
+                  "name": "entIcon4",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "handyman",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "hYZlU",
+                  "name": "entText4",
+                  "fill": "#333333",
+                  "content": "服务",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "3UEAz",
+          "name": "sectionTitle",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFFFFF",
+          "padding": [
+            16,
+            16,
+            12,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "GUayb",
+              "name": "titleLeft",
+              "fill": "#1A1A1A",
+              "content": "推荐资讯",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "0Oysi",
+              "name": "moreLink",
+              "fill": "#FF6B35",
+              "content": "查看更多 >",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WXfMP",
+          "name": "newsFeed",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            0,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "P4m87",
+              "name": "newsCard",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RHbQT",
+                  "name": "newsImage",
+                  "width": 100,
+                  "height": 76,
+                  "fill": "#E0E0E0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "M8517",
+                  "name": "newsContent",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FgTdX",
+                      "name": "newsTitle",
+                      "fill": "#1A1A1A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "2024款特斯拉Model 3全面升级，续航提升10%",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZXaqU",
+                      "name": "newsMeta",
+                      "fill": "#999999",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "新车资讯 · 2.3万阅读",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j9HMj",
+          "name": "bottomNav",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "outside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#E5E5E5"
+          },
+          "padding": [
+            8,
+            16
+          ],
+          "justifyContent": "space_around",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "mmd74",
+              "name": "navHome",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "6alpk",
+                  "name": "navIcon1",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "home",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "9eYYS",
+                  "name": "navText1",
+                  "fill": "#FF6B35",
+                  "content": "首页",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jvPXl",
+              "name": "navNews",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "eZL7H",
+                  "name": "navIcon2",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "article",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "3xoQ2",
+                  "name": "navText2",
+                  "fill": "#999999",
+                  "content": "资讯",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wxlvb",
+              "name": "navCar",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "5NcVt",
+                  "name": "navIcon3",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "garage",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "t8qTd",
+                  "name": "navText3",
+                  "fill": "#999999",
+                  "content": "车型",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZW9S1",
+              "name": "navCommunity",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "kcySf",
+                  "name": "navIcon4",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "groups",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "wKBmh",
+                  "name": "navText4",
+                  "fill": "#999999",
+                  "content": "社区",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "4PiRw",
+              "name": "navProfile",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "uYFAQ",
+                  "name": "navIcon5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "person",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "a3pq8",
+                  "name": "navText5",
+                  "fill": "#999999",
+                  "content": "我的",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "CeEzh",
+      "x": 400,
+      "y": 0,
+      "name": "AutoHub News Screen",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Afipd",
+          "name": "nsStatusBar",
+          "width": "fill_container",
+          "height": 44,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "3LjPl",
+              "name": "nsTime",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "9Tkog",
+              "name": "nsRightIcons",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "hXUSf",
+                  "name": "nsSignal",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "signal_cellular_alt",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "Ci7pD",
+                  "name": "nsWifi",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "BRgsb",
+                  "name": "nsBattery",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "battery_full",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Lc8Mw",
+          "name": "nsHeader",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "jCO2f",
+              "name": "nsTitle",
+              "fill": "#1A1A1A",
+              "content": "汽车资讯",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "icon_font",
+              "id": "f18SL",
+              "name": "nsSearch",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "search",
+              "iconFontFamily": "Material Symbols Rounded",
+              "fill": "#666666"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "905sF",
+          "name": "nsTabs",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFFFFF",
+          "gap": 16,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "lMrgk",
+              "name": "nsTab1",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PVYsC",
+                  "name": "nsTabText1",
+                  "fill": "#FF6B35",
+                  "content": "推荐",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "L5hOe",
+                  "name": "nsTabLine1",
+                  "width": 20,
+                  "height": 3,
+                  "fill": "#FF6B35",
+                  "cornerRadius": 1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "8N7ur",
+              "name": "nsTab2",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cbbDt",
+                  "name": "nsTabText2",
+                  "fill": "#666666",
+                  "content": "热点",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sAyU8",
+              "name": "nsTab3",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ptgWW",
+                  "name": "nsTabText3",
+                  "fill": "#666666",
+                  "content": "视频",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C2px2",
+              "name": "nsTab4",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MSB0S",
+                  "name": "nsTabText4",
+                  "fill": "#666666",
+                  "content": "图片",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "i7LR8",
+          "name": "nsNewsFeed",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            0,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "e5mXY",
+              "name": "nsNewsCard1",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "3IPOE",
+                  "name": "nsNewsImage1",
+                  "width": 100,
+                  "height": 76,
+                  "fill": "#E0E0E0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "Mzwkg",
+                  "name": "nsNewsContent1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dphZ2",
+                      "name": "nsNewsTitle1",
+                      "fill": "#1A1A1A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "比亚迪秦PLUS DM-i降至9.98万起，轩逸朗逸慌了",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KIaL7",
+                      "name": "nsNewsMeta1",
+                      "fill": "#999999",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "国产新车 · 1.8万阅读",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "15HNX",
+              "name": "nsNewsCard2",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oHsaT",
+                  "name": "nsNewsImage2",
+                  "width": 100,
+                  "height": 76,
+                  "fill": "#D0D0D0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "K4cUO",
+                  "name": "nsNewsContent2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NkVqV",
+                      "name": "nsNewsTitle2",
+                      "fill": "#1A1A1A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "大众ID.3限时优惠3.5万，12.59万起售",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DyaO9",
+                      "name": "nsNewsMeta2",
+                      "fill": "#999999",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "降价资讯 · 2.1万阅读",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1oW5e",
+              "name": "nsNewsCard3",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F2I0S",
+                  "name": "nsNewsImage3",
+                  "width": 100,
+                  "height": 76,
+                  "fill": "#C0C0C0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "ODF5U",
+                  "name": "nsNewsContent3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Yo6PY",
+                      "name": "nsNewsTitle3",
+                      "fill": "#1A1A1A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "理想L7/L8/L9OTA升级，新增20项功能",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 15,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tuG7U",
+                      "name": "nsNewsMeta3",
+                      "fill": "#999999",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "智能科技 · 3.5万阅读",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "n5No3",
+          "name": "nsBottomNav",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "outside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#E5E5E5"
+          },
+          "padding": [
+            8,
+            16
+          ],
+          "justifyContent": "space_around",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wz60u",
+              "name": "nsNavHome",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "SerFk",
+                  "name": "nsNavIcon1",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "home",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "ek0rT",
+                  "name": "nsNavText1",
+                  "fill": "#999999",
+                  "content": "首页",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "as2k0",
+              "name": "nsNavNews",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "dGMnS",
+                  "name": "nsNavIcon2",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "article",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "tuX7s",
+                  "name": "nsNavText2",
+                  "fill": "#FF6B35",
+                  "content": "资讯",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2dD1e",
+              "name": "nsNavCar",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "hWKL7",
+                  "name": "nsNavIcon3",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "garage",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "zzo4K",
+                  "name": "nsNavText3",
+                  "fill": "#999999",
+                  "content": "车型",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hPT7z",
+              "name": "nsNavCommunity",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "Rv1ch",
+                  "name": "nsNavIcon4",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "groups",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "I5iMD",
+                  "name": "nsNavText4",
+                  "fill": "#999999",
+                  "content": "社区",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "57IC1",
+              "name": "nsNavProfile",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "bHBt2",
+                  "name": "nsNavIcon5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "person",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "zdArJ",
+                  "name": "nsNavText5",
+                  "fill": "#999999",
+                  "content": "我的",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bpNX9",
+      "x": 800,
+      "y": 0,
+      "name": "AutoHub Car Screen",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "5NeJd",
+          "name": "csStatusBar",
+          "width": "fill_container",
+          "height": 44,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "rbHqO",
+              "name": "csTime",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "y0BDP",
+              "name": "csRightIcons",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "zQRHB",
+                  "name": "csSignal",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "signal_cellular_alt",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "8GkN1",
+                  "name": "csWifi",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "Z6u0F",
+                  "name": "csBattery",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "battery_full",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Axw93",
+          "name": "csHeader",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Zy1Kj",
+              "name": "csTitle",
+              "fill": "#1A1A1A",
+              "content": "车型库",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "icon_font",
+              "id": "raPt3",
+              "name": "csSearch",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "search",
+              "iconFontFamily": "Material Symbols Rounded",
+              "fill": "#666666"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MKUrF",
+          "name": "csFilterBar",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFFFFF",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "brFrz",
+              "name": "csFilter1",
+              "cornerRadius": 20,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "gap": 4,
+              "padding": [
+                8,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "5kybx",
+                  "name": "csFilterText1",
+                  "fill": "#333333",
+                  "content": "级别",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "01Xxv",
+                  "name": "csFilterIcon1",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "expand_more",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#666666"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ifLEu",
+              "name": "csFilter2",
+              "cornerRadius": 20,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "gap": 4,
+              "padding": [
+                8,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u4N1B",
+                  "name": "csFilterText2",
+                  "fill": "#333333",
+                  "content": "价位",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "iu0rA",
+                  "name": "csFilterIcon2",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "expand_more",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#666666"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CDYe9",
+              "name": "csFilter3",
+              "cornerRadius": 20,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "gap": 4,
+              "padding": [
+                8,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KwDbb",
+                  "name": "csFilterText3",
+                  "fill": "#333333",
+                  "content": "能源",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "OQ0dT",
+                  "name": "csFilterIcon3",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "expand_more",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#666666"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "n6Tiw",
+          "name": "csBrandSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "lwYtW",
+              "name": "csBrandHeader",
+              "width": "fill_container",
+              "height": 40,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TrFqB",
+                  "name": "csBrandTitle",
+                  "fill": "#1A1A1A",
+                  "content": "热门品牌",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "KxWoP",
+                  "name": "csLetterIndex",
+                  "fill": "#FF6B35",
+                  "content": "A-Z",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cGCIU",
+              "name": "csCarGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GsgtA",
+                  "name": "csCarCard",
+                  "width": "fill_container",
+                  "height": 100,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E5E5"
+                  },
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Jqkro",
+                      "name": "csCarImage",
+                      "width": 100,
+                      "height": 76,
+                      "fill": "#E0E0E0",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WnoGH",
+                      "name": "csCarContent",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        0,
+                        4
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SZ5Yt",
+                          "name": "csCarName",
+                          "fill": "#1A1A1A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "比亚迪 汉DM-i",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qAyt7",
+                          "name": "csCarInfo",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "中大型车 | 插电混动",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OA8XO",
+                          "name": "csCarPrice",
+                          "fill": "#FF6B35",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "18.98万起",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Fy7t2",
+                  "name": "csCarCard2",
+                  "width": "fill_container",
+                  "height": 100,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E5E5"
+                  },
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "0w3RO",
+                      "name": "csCarImage2",
+                      "width": 100,
+                      "height": 76,
+                      "fill": "#D0D0D0",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "blV76",
+                      "name": "csCarContent2",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        0,
+                        4
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pfwiL",
+                          "name": "csCarName2",
+                          "fill": "#1A1A1A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "特斯拉 Model Y",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wXSp4",
+                          "name": "csCarInfo2",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "中型SUV | 纯电动",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Rl8tJ",
+                          "name": "csCarPrice2",
+                          "fill": "#FF6B35",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "26.39万起",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JhiY5",
+                  "name": "csCarCard3",
+                  "width": "fill_container",
+                  "height": 100,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E5E5E5"
+                  },
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3dtt6",
+                      "name": "csCarImage3",
+                      "width": 100,
+                      "height": 76,
+                      "fill": "#C0C0C0",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Vmbv9",
+                      "name": "csCarContent3",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        0,
+                        4
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ndICS",
+                          "name": "csCarName3",
+                          "fill": "#1A1A1A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "大众 帕萨特",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0lFb6",
+                          "name": "csCarInfo3",
+                          "fill": "#666666",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "中型车 | 燃油",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cQoag",
+                          "name": "csCarPrice3",
+                          "fill": "#FF6B35",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "15.59万起",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hyK3N",
+          "name": "csBottomNav",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "outside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#E5E5E5"
+          },
+          "padding": [
+            8,
+            16
+          ],
+          "justifyContent": "space_around",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "y2iJM",
+              "name": "csNavHome",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "LbqwH",
+                  "name": "csNavIcon1",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "home",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "s6cY8",
+                  "name": "csNavText1",
+                  "fill": "#999999",
+                  "content": "首页",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TqQlw",
+              "name": "csNavNews",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "oSmMS",
+                  "name": "csNavIcon2",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "article",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "k03XI",
+                  "name": "csNavText2",
+                  "fill": "#999999",
+                  "content": "资讯",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6XUNB",
+              "name": "csNavCar",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "L9ObG",
+                  "name": "csNavIcon3",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "garage",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "h8eGS",
+                  "name": "csNavText3",
+                  "fill": "#FF6B35",
+                  "content": "车型",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "EqX71",
+              "name": "csNavCommunity",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "uTzOv",
+                  "name": "csNavIcon4",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "groups",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "5r7KP",
+                  "name": "csNavText4",
+                  "fill": "#999999",
+                  "content": "社区",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CfgRX",
+              "name": "csNavProfile",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "emfLa",
+                  "name": "csNavIcon5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "person",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "avWvS",
+                  "name": "csNavText5",
+                  "fill": "#999999",
+                  "content": "我的",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "UThWM",
+      "x": 1200,
+      "y": 0,
+      "name": "AutoHub Community Screen",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "FdWZ4",
+          "name": "cmsStatusBar",
+          "width": "fill_container",
+          "height": 44,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Dapbj",
+              "name": "cmsTime",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "rDHjB",
+              "name": "cmsRightIcons",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "jw5Gu",
+                  "name": "cmsSignal",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "signal_cellular_alt",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "zMpvO",
+                  "name": "cmsWifi",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "Cjrzm",
+                  "name": "cmsBattery",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "battery_full",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Vn5zH",
+          "name": "cmsHeader",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "AsGEU",
+              "name": "cmsTitle",
+              "fill": "#1A1A1A",
+              "content": "汽车社区",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "icon_font",
+              "id": "Minnp",
+              "name": "cmsAddPost",
+              "width": 28,
+              "height": 28,
+              "iconFontName": "add_circle",
+              "iconFontFamily": "Material Symbols Rounded",
+              "fill": "#FF6B35"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bIr7C",
+          "name": "cmsTabs",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFFFFF",
+          "gap": 16,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "K8ntu",
+              "name": "cmsTab1",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zLjjo",
+                  "name": "cmsTabText1",
+                  "fill": "#FF6B35",
+                  "content": "关注",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "qKYTt",
+                  "name": "cmsTabLine1",
+                  "width": 20,
+                  "height": 3,
+                  "fill": "#FF6B35",
+                  "cornerRadius": 1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cwyvN",
+              "name": "cmsTab2",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FoLe7",
+                  "name": "cmsTabText2",
+                  "fill": "#666666",
+                  "content": "推荐",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k9hY1",
+              "name": "cmsTab3",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UZnp6",
+                  "name": "cmsTabText3",
+                  "fill": "#666666",
+                  "content": "热门",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9XOnI",
+          "name": "cmsPostFeed",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            0,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "ylqMr",
+              "name": "cmsPostCard",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "layout": "vertical",
+              "padding": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6JjG2",
+                  "name": "cmsUserRow",
+                  "width": "fill_container",
+                  "height": 44,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9ocuQ",
+                      "name": "cmsAvatar",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "#E0E0E0",
+                      "cornerRadius": 20
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ESvN2",
+                      "name": "cmsUserInfo",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "omdy5",
+                          "name": "cmsUserName",
+                          "fill": "#1A1A1A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "特斯拉车主联盟",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "a1rUF",
+                          "name": "cmsPostTime",
+                          "fill": "#999999",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "2小时前",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "B4Q5n",
+                      "name": "cmsMoreBtn",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "more_vert",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "#999999"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "IcRQ2",
+                  "name": "cmsPostContent",
+                  "fill": "#333333",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "提车三个月，Model Y真实用车体验分享...空间真的很大，家庭出行完全够用！智能化程度也很高，语音助手响应很快。唯一不足的就是避震稍微硬了点...",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "k140g",
+                  "name": "cmsPostImages",
+                  "width": "fill_container",
+                  "height": 120,
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gIPnY",
+                      "name": "cmsImg1",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#D0D0D0",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mom45",
+                      "name": "cmsImg2",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#C0C0C0",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GllUt",
+                      "name": "cmsImg3",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#B0B0B0",
+                      "cornerRadius": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZGuDu",
+                  "name": "cmsPostActions",
+                  "width": "fill_container",
+                  "height": 44,
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T6AUr",
+                      "name": "cmsLikeBtn",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "2tCPw",
+                          "name": "cmsLikeIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "thumb_up",
+                          "iconFontFamily": "Material Symbols Rounded",
+                          "fill": "#666666"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AK5np",
+                          "name": "cmsLikeCount",
+                          "fill": "#666666",
+                          "content": "326",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hV8CE",
+                      "name": "cmsCommentBtn",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "L16WG",
+                          "name": "cmsCommentIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "chat_bubble",
+                          "iconFontFamily": "Material Symbols Rounded",
+                          "fill": "#666666"
+                        },
+                        {
+                          "type": "text",
+                          "id": "98c7r",
+                          "name": "cmsCommentCount",
+                          "fill": "#666666",
+                          "content": "89",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UpMQb",
+                      "name": "cmsShareBtn",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "MhmSm",
+                          "name": "cmsShareIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "share",
+                          "iconFontFamily": "Material Symbols Rounded",
+                          "fill": "#666666"
+                        },
+                        {
+                          "type": "text",
+                          "id": "sjkDF",
+                          "name": "cmsShareText",
+                          "fill": "#666666",
+                          "content": "分享",
+                          "fontFamily": "Noto Sans SC",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Kxtbd",
+          "name": "cmsBottomNav",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "outside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#E5E5E5"
+          },
+          "padding": [
+            8,
+            16
+          ],
+          "justifyContent": "space_around",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "I92KH",
+              "name": "cmsNavHome",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "Zf6R1",
+                  "name": "cmsNavIcon1",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "home",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "81BeT",
+                  "name": "cmsNavText1",
+                  "fill": "#999999",
+                  "content": "首页",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ipEMo",
+              "name": "cmsNavNews",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "0v2UQ",
+                  "name": "cmsNavIcon2",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "article",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "x5NXb",
+                  "name": "cmsNavText2",
+                  "fill": "#999999",
+                  "content": "资讯",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yTWLo",
+              "name": "cmsNavCar",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "WhhFq",
+                  "name": "cmsNavIcon3",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "garage",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "9lQPc",
+                  "name": "cmsNavText3",
+                  "fill": "#999999",
+                  "content": "车型",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "7OGmf",
+              "name": "cmsNavCommunity",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "qYyxt",
+                  "name": "cmsNavIcon4",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "groups",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "a4eRg",
+                  "name": "cmsNavText4",
+                  "fill": "#FF6B35",
+                  "content": "社区",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iBk8M",
+              "name": "cmsNavProfile",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "pFl99",
+                  "name": "cmsNavIcon5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "person",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "3gdpM",
+                  "name": "cmsNavText5",
+                  "fill": "#999999",
+                  "content": "我的",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "g2eSw",
+      "x": 1600,
+      "y": 0,
+      "name": "AutoHub Profile Screen",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "iAcJe",
+          "name": "psStatusBar",
+          "width": "fill_container",
+          "height": 44,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "HM1CM",
+              "name": "psTime",
+              "fill": "#1A1A1A",
+              "content": "9:41",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "8boUD",
+              "name": "psRightIcons",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "UdTdR",
+                  "name": "psSignal",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "signal_cellular_alt",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "U6kvs",
+                  "name": "psWifi",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "KqG84",
+                  "name": "psBattery",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "battery_full",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#1A1A1A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PP4Hc",
+          "name": "psHeader",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "41xFx",
+              "name": "psTitle",
+              "fill": "#1A1A1A",
+              "content": "我的",
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 22,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "icon_font",
+              "id": "fFEid",
+              "name": "psSettings",
+              "width": 24,
+              "height": 24,
+              "iconFontName": "settings",
+              "iconFontFamily": "Material Symbols Rounded",
+              "fill": "#666666"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VtxBV",
+          "name": "psProfileCard",
+          "width": "fill_container",
+          "height": 120,
+          "fill": "linear-gradient(135deg, #FF6B35 0%, #FF8C5A 100%)",
+          "gap": 12,
+          "padding": [
+            12,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZWgMi",
+              "name": "psAvatar",
+              "width": 72,
+              "height": 72,
+              "fill": "#FFFFFF",
+              "cornerRadius": 36
+            },
+            {
+              "type": "frame",
+              "id": "yOlzI",
+              "name": "psUserInfo",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ha945",
+                  "name": "psUserName",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "汽车爱好者",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 20,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "78V72",
+                  "name": "psUserBio",
+                  "fill": "rgba(255,255,255,0.9)",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "特斯拉Model 3车主 | 资深车迷",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SjH0Q",
+              "name": "psStatsRow",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6nx3w",
+                  "name": "psStat1",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "3z79x",
+                      "name": "psStatCount1",
+                      "fill": "#FFFFFF",
+                      "content": "128",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NCWpo",
+                      "name": "psStatLabel1",
+                      "fill": "rgba(255,255,255,0.9)",
+                      "content": "关注",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QHkLa",
+                  "name": "psStat2",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ni7EZ",
+                      "name": "psStatCount2",
+                      "fill": "#FFFFFF",
+                      "content": "256",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MFy7A",
+                      "name": "psStatLabel2",
+                      "fill": "rgba(255,255,255,0.9)",
+                      "content": "粉丝",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mah9g",
+                  "name": "psStat3",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rv6CA",
+                      "name": "psStatCount3",
+                      "fill": "#FFFFFF",
+                      "content": "64",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EUgda",
+                      "name": "psStatLabel3",
+                      "fill": "rgba(255,255,255,0.9)",
+                      "content": "获赞",
+                      "fontFamily": "Noto Sans SC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "kWPhi",
+          "name": "psFeatures",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": [
+            8,
+            16
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "08A9C",
+              "name": "psFeature1",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "JtUiE",
+                  "name": "psFeatureIcon1",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "bookmark",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "jgxYy",
+                  "name": "psFeatureText1",
+                  "fill": "#1A1A1A",
+                  "content": "我的收藏",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "WpCfW",
+                  "name": "psFeatureArrow1",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "chevron_right",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sRv9L",
+              "name": "psFeature2",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "HIoc1",
+                  "name": "psFeatureIcon2",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "history",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "8vUym",
+                  "name": "psFeatureText2",
+                  "fill": "#1A1A1A",
+                  "content": "浏览历史",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "IoOTF",
+                  "name": "psFeatureArrow2",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "chevron_right",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WBwB4",
+              "name": "psFeature3",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "bAB52",
+                  "name": "psFeatureIcon3",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "edit_note",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "3yAKY",
+                  "name": "psFeatureText3",
+                  "fill": "#1A1A1A",
+                  "content": "我的帖子",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "ypbZM",
+                  "name": "psFeatureArrow3",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "chevron_right",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vHBj7",
+              "name": "psFeature4",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "IGKVv",
+                  "name": "psFeatureIcon4",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "notifications",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "WHYWd",
+                  "name": "psFeatureText4",
+                  "fill": "#1A1A1A",
+                  "content": "消息通知",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "HB6PJ",
+                  "name": "psFeatureArrow4",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "chevron_right",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "saNMn",
+              "name": "psFeature5",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "Pqg9X",
+                  "name": "psFeatureIcon5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "help",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "aN4Op",
+                  "name": "psFeatureText5",
+                  "fill": "#1A1A1A",
+                  "content": "帮助中心",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "PtKg7",
+                  "name": "psFeatureArrow5",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "chevron_right",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qq4hz",
+              "name": "psFeature6",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "3I3v6",
+                  "name": "psFeatureIcon6",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "info",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "b8iYU",
+                  "name": "psFeatureText6",
+                  "fill": "#1A1A1A",
+                  "content": "关于我们",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "YMLAa",
+                  "name": "psFeatureArrow6",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "chevron_right",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "44aln",
+          "name": "psBottomNav",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "outside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#E5E5E5"
+          },
+          "padding": [
+            8,
+            16
+          ],
+          "justifyContent": "space_around",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "XRUbv",
+              "name": "psNavHome",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "nho6l",
+                  "name": "psNavIcon1",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "home",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "QHGLK",
+                  "name": "psNavText1",
+                  "fill": "#999999",
+                  "content": "首页",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ljNib",
+              "name": "psNavNews",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "U78Q9",
+                  "name": "psNavIcon2",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "article",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "rPFdt",
+                  "name": "psNavText2",
+                  "fill": "#999999",
+                  "content": "资讯",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dhDbp",
+              "name": "psNavCar",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "5EKYi",
+                  "name": "psNavIcon3",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "garage",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "nXeT6",
+                  "name": "psNavText3",
+                  "fill": "#999999",
+                  "content": "车型",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nrBtK",
+              "name": "psNavCommunity",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "tDF8g",
+                  "name": "psNavIcon4",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "groups",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#999999"
+                },
+                {
+                  "type": "text",
+                  "id": "8jXx3",
+                  "name": "psNavText4",
+                  "fill": "#999999",
+                  "content": "社区",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W3chj",
+              "name": "psNavProfile",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "lECjl",
+                  "name": "psNavIcon5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "person",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FF6B35"
+                },
+                {
+                  "type": "text",
+                  "id": "CIBaO",
+                  "name": "psNavText5",
+                  "fill": "#FF6B35",
+                  "content": "我的",
+                  "fontFamily": "Noto Sans SC",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
