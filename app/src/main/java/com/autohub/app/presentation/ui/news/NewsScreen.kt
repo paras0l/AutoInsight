@@ -54,6 +54,7 @@ import com.autohub.app.presentation.ui.components.BottomNavBar
 fun NewsScreen(
     onNavigateBack: () -> Unit,
     onNavigateToHome: () -> Unit,
+    onNavigateToQAndA: () -> Unit,
     onNavigateToCar: () -> Unit,
     onNavigateToCommunity: () -> Unit,
     onNavigateToProfile: () -> Unit,
@@ -81,8 +82,8 @@ fun NewsScreen(
                 currentRoute = "news",
                 onNavigateToHome = onNavigateToHome,
                 onNavigateToNews = { },
+                onNavigateToQAndA = onNavigateToQAndA,
                 onNavigateToCar = onNavigateToCar,
-                onNavigateToCommunity = onNavigateToCommunity,
                 onNavigateToProfile = onNavigateToProfile
             )
         }

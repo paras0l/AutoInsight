@@ -20,6 +20,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Create
+import androidx.compose.material.icons.filled.Feedback
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Settings
@@ -61,9 +63,16 @@ fun ProfileScreen(
     onNavigateBack: () -> Unit,
     onNavigateToHome: () -> Unit,
     onNavigateToNews: () -> Unit,
+    onNavigateToQAndA: () -> Unit,
     onNavigateToCar: () -> Unit,
     onNavigateToCommunity: () -> Unit,
     onNavigateToLogin: () -> Unit,
+    onNavigateToFavorites: () -> Unit = { },
+    onNavigateToHistory: () -> Unit = { },
+    onNavigateToCreation: () -> Unit = { },
+    onNavigateToNotifications: () -> Unit = { },
+    onNavigateToFeedback: () -> Unit = { },
+    onNavigateToSettings: () -> Unit = { },
     viewModel: ProfileViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -78,14 +87,6 @@ fun ProfileScreen(
                         fontWeight = FontWeight.Bold
                     )
                 },
-                actions = {
-                    IconButton(onClick = { }) {
-                        Icon(
-                            imageVector = Icons.Default.Settings,
-                            contentDescription = "设置"
-                        )
-                    }
-                },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.background
                 )
@@ -96,8 +97,8 @@ fun ProfileScreen(
                 currentRoute = "profile",
                 onNavigateToHome = onNavigateToHome,
                 onNavigateToNews = onNavigateToNews,
+                onNavigateToQAndA = onNavigateToQAndA,
                 onNavigateToCar = onNavigateToCar,
-                onNavigateToCommunity = onNavigateToCommunity,
                 onNavigateToProfile = { }
             )
         }
@@ -122,7 +123,13 @@ fun ProfileScreen(
                     ProfileContent(
                         user = uiState.user!!,
                         onEditProfile = { },
-                        onLogout = { viewModel.logout() }
+                        onLogout = { viewModel.logout() },
+                        onNavigateToFavorites = onNavigateToFavorites,
+                        onNavigateToHistory = onNavigateToHistory,
+                        onNavigateToCreation = onNavigateToCreation,
+                        onNavigateToNotifications = onNavigateToNotifications,
+                        onNavigateToFeedback = onNavigateToFeedback,
+                        onNavigateToSettings = onNavigateToSettings
                     )
                 }
 
@@ -147,7 +154,13 @@ fun ProfileScreen(
 private fun ProfileContent(
     user: User,
     onEditProfile: () -> Unit,
-    onLogout: () -> Unit
+    onLogout: () -> Unit,
+    onNavigateToFavorites: () -> Unit = { },
+    onNavigateToHistory: () -> Unit = { },
+    onNavigateToCreation: () -> Unit = { },
+    onNavigateToNotifications: () -> Unit = { },
+    onNavigateToFeedback: () -> Unit = { },
+    onNavigateToSettings: () -> Unit = { }
 ) {
     Column(
         modifier = Modifier
@@ -225,7 +238,14 @@ private fun ProfileContent(
 
         Spacer(modifier = Modifier.height(20.dp))
 
-        FeatureList()
+        FeatureList(
+            onNavigateToFavorites = onNavigateToFavorites,
+            onNavigateToHistory = onNavigateToHistory,
+            onNavigateToCreation = onNavigateToCreation,
+            onNavigateToNotifications = onNavigateToNotifications,
+            onNavigateToFeedback = onNavigateToFeedback,
+            onNavigateToSettings = onNavigateToSettings
+        )
     }
 }
 
@@ -247,7 +267,14 @@ private fun StatItem(count: Int, label: String) {
 }
 
 @Composable
-private fun FeatureList() {
+private fun FeatureList(
+    onNavigateToFavorites: () -> Unit = { },
+    onNavigateToHistory: () -> Unit = { },
+    onNavigateToCreation: () -> Unit = { },
+    onNavigateToNotifications: () -> Unit = { },
+    onNavigateToFeedback: () -> Unit = { },
+    onNavigateToSettings: () -> Unit = { }
+) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(12.dp),
@@ -260,7 +287,7 @@ private fun FeatureList() {
             FeatureItem(
                 icon = Icons.Default.Star,
                 title = "我的收藏",
-                onClick = { }
+                onClick = onNavigateToFavorites
             )
 
             Divider(
@@ -271,7 +298,18 @@ private fun FeatureList() {
             FeatureItem(
                 icon = Icons.Default.History,
                 title = "浏览历史",
-                onClick = { }
+                onClick = onNavigateToHistory
+            )
+
+            Divider(
+                modifier = Modifier.padding(horizontal = 16.dp),
+                color = MaterialTheme.colorScheme.outlineVariant
+            )
+
+            FeatureItem(
+                icon = Icons.Default.Create,
+                title = "创作中心",
+                onClick = onNavigateToCreation
             )
 
             Divider(
@@ -282,7 +320,18 @@ private fun FeatureList() {
             FeatureItem(
                 icon = Icons.Default.Notifications,
                 title = "消息通知",
-                onClick = { }
+                onClick = onNavigateToNotifications
+            )
+
+            Divider(
+                modifier = Modifier.padding(horizontal = 16.dp),
+                color = MaterialTheme.colorScheme.outlineVariant
+            )
+
+            FeatureItem(
+                icon = Icons.Default.Feedback,
+                title = "用户反馈",
+                onClick = onNavigateToFeedback
             )
 
             Divider(
@@ -293,7 +342,7 @@ private fun FeatureList() {
             FeatureItem(
                 icon = Icons.Default.Settings,
                 title = "设置",
-                onClick = { }
+                onClick = onNavigateToSettings
             )
         }
     }

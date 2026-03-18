@@ -61,6 +61,7 @@ fun CommunityScreen(
     onNavigateBack: () -> Unit,
     onNavigateToHome: () -> Unit,
     onNavigateToNews: () -> Unit,
+    onNavigateToQAndA: () -> Unit,
     onNavigateToCar: () -> Unit,
     onNavigateToProfile: () -> Unit,
     onNavigateToPostDetail: (Int) -> Unit
@@ -87,8 +88,8 @@ fun CommunityScreen(
                 currentRoute = "community",
                 onNavigateToHome = onNavigateToHome,
                 onNavigateToNews = onNavigateToNews,
+                onNavigateToQAndA = onNavigateToQAndA,
                 onNavigateToCar = onNavigateToCar,
-                onNavigateToCommunity = { },
                 onNavigateToProfile = onNavigateToProfile
             )
         },

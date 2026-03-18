@@ -18,6 +18,7 @@ import com.autohub.app.data.repository.UserRepositoryImpl
 import com.autohub.app.domain.repository.CarRepository
 import com.autohub.app.domain.repository.NewsRepository
 import com.autohub.app.domain.repository.UserRepository
+import com.google.gson.Gson
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -30,6 +31,12 @@ import javax.inject.Singleton
 @Module
 @InstallIn(SingletonComponent::class)
 object AppModule {
+
+    @Provides
+    @Singleton
+    fun provideGson(): Gson {
+        return Gson()
+    }
 
     @Provides
     @Singleton

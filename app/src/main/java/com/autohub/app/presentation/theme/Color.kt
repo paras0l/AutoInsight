@@ -26,3 +26,12 @@ val Info = Color(0xFF2196F3)
 
 val GradientStart = Color(0xFFFF6B35)
 val GradientEnd = Color(0xFFFF8C5A)
+
+val GradientPurple = Color(0xFF8B5CF6)
+val GradientPurpleLight = Color(0xFFA78BFA)
+val GradientPurpleDark = Color(0xFF7C3AED)
+
+val GradientBlue = Color(0xFF3B82F6)
+val GradientBlueLight = Color(0xFF60A5FA)
+
+val CardGlassmorphismBg = Color(0x0AFFFFFF)

@@ -55,6 +55,7 @@ fun CarScreen(
     onNavigateBack: () -> Unit,
     onNavigateToHome: () -> Unit,
     onNavigateToNews: () -> Unit,
+    onNavigateToQAndA: () -> Unit,
     onNavigateToCommunity: () -> Unit,
     onNavigateToProfile: () -> Unit,
     onNavigateToCarDetail: (Int) -> Unit,
@@ -68,7 +69,7 @@ fun CarScreen(
             TopAppBar(
                 title = {
                     Text(
-                        text = "车型库",
+                        text = "看车",
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold
                     )
@@ -83,8 +84,8 @@ fun CarScreen(
                 currentRoute = "car",
                 onNavigateToHome = onNavigateToHome,
                 onNavigateToNews = onNavigateToNews,
+                onNavigateToQAndA = onNavigateToQAndA,
                 onNavigateToCar = { },
-                onNavigateToCommunity = onNavigateToCommunity,
                 onNavigateToProfile = onNavigateToProfile
             )
         }
