@@ -118,9 +118,11 @@ fun AppNavigation(navController: NavHostController) {
             route = Screen.CarDetail.route,
             arguments = listOf(navArgument("carId") { type = NavType.IntType })
         ) {
+            val carId = it.arguments?.getInt("carId") ?: 0
             CarDetailScreen(
-                carId = it.arguments?.getInt("carId") ?: 0,
-                onNavigateBack = { navController.popBackStack() }
+                carId = carId,
+                onNavigateBack = { navController.popBackStack() },
+                onNavigateToAR = { navController.navigate(Screen.carAR(carId)) }
             )
         }
         composable(

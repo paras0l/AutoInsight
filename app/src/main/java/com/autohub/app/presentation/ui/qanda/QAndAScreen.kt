@@ -28,6 +28,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -46,6 +47,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.automirrored.outlined.TrendingDown
 import androidx.compose.material.icons.filled.Bolt
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.ElectricBolt
 import androidx.compose.material.icons.filled.EmojiEvents
@@ -605,28 +607,37 @@ fun QAndAScreen(
             exit = slideOutHorizontally(targetOffsetX = { it }) + fadeOut()
         ) {
             Box(modifier = Modifier.fillMaxSize()) {
+                // 全屏遮罩：点击非侧边栏区域关闭面板
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .background(Color.Black.copy(alpha = 0.3f))
+                        .clickable { showHistoryPanel = false }
+                )
+
+                // 侧边栏（280dp）：用空 clickable 拦截事件，防止穿透到遮罩
                 Box(
                     modifier = Modifier
                         .fillMaxHeight()
                         .width(280.dp)
                         .align(Alignment.CenterEnd)
+                        .clickable(
+                            interactionSource = remember { MutableInteractionSource() },
+                            indication = null
+                        ) { /* 消费点击，不关闭面板 */ }
                 ) {
                     HistorySidePanel(
                         historyItems = historyItems,
+                        onClose = { showHistoryPanel = false },
+                        onLoadSession = { item ->
+                            qAndAViewModel.loadSessionFromHistory(item)
+                            showHistoryPanel = false
+                        },
                         onDeleteHistory = { item ->
                             qAndAViewModel.deleteHistoryItem(item.id)
                         }
                     )
                 }
-                
-                Box(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .width(280.dp)
-                        .align(Alignment.CenterStart)
-                        .background(Color.Black.copy(alpha = 0.3f))
-                        .clickable { showHistoryPanel = false }
-                )
             }
         }
     }
@@ -909,23 +920,42 @@ private fun TypingIndicator(
 @Composable
 private fun HistorySidePanel(
     historyItems: List<HistoryItem>,
+    onClose: () -> Unit,
+    onLoadSession: (HistoryItem) -> Unit,
     onDeleteHistory: (HistoryItem) -> Unit
 ) {
     Surface(
-        modifier = Modifier.fillMaxHeight(),
+        modifier = Modifier
+            .fillMaxHeight()
+            .statusBarsPadding(),
         shadowElevation = 8.dp,
         color = MaterialTheme.colorScheme.surface
     ) {
         Column(
             modifier = Modifier.fillMaxSize()
         ) {
-            Text(
-                text = "历史记录",
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(16.dp)
-            )
-            
+            // 标题栏 + 关闭按钮
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(start = 16.dp, end = 4.dp, top = 8.dp, bottom = 4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Text(
+                    text = "历史记录",
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold
+                )
+                IconButton(onClick = onClose) {
+                    Icon(
+                        imageVector = Icons.Filled.Close,
+                        contentDescription = "关闭",
+                        tint = TextSecondary
+                    )
+                }
+            }
+
             if (historyItems.isEmpty()) {
                 Box(
                     modifier = Modifier
@@ -957,7 +987,7 @@ private fun HistorySidePanel(
                     items(historyItems) { item ->
                         HistoryListItem(
                             item = item,
-                            onClick = { },
+                            onClick = { onLoadSession(item) },
                             onDelete = { onDeleteHistory(item) }
                         )
                     }
