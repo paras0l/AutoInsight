@@ -24,7 +24,7 @@ class CarRepositoryImpl @Inject constructor(
         }
     }
 
-    override suspend fun getCarDetail(id: Int): Result<Car> {
+    override suspend fun getCarDetail(id: String): Result<Car> {
         return try {
             val response = api.getCarDetail(id)
             if (response.isSuccessful) {
@@ -60,7 +60,7 @@ class CarRepositoryImpl @Inject constructor(
         emit(emptyList())
     }
 
-    override suspend fun toggleFavorite(id: Int): Result<Boolean> {
+    override suspend fun toggleFavorite(id: String): Result<Boolean> {
         return try {
             val car = carDao.getCarById(id)
             val newStatus = !(car?.isFavorite ?: false)

@@ -1,11 +1,11 @@
 package com.autohub.app.domain.model
 
 data class News(
-    val id: Int,
+    val id: String,
     val title: String,
     val summary: String?,
     val coverUrl: String?,
-    val authorId: Int,
+    val authorId: String,
     val category: String,
     val tags: List<String>?,
     val viewCount: Int,

@@ -5,9 +5,9 @@ import kotlinx.coroutines.flow.Flow
 
 interface NewsRepository {
     fun getNewsList(): Flow<List<News>>
-    suspend fun getNewsDetail(id: Int): Result<News>
+    suspend fun getNewsDetail(id: String): Result<News>
     fun searchNews(keyword: String): Flow<List<News>>
-    suspend fun toggleFavorite(id: Int): Result<Boolean>
+    suspend fun toggleFavorite(id: String): Result<Boolean>
     fun getFavoriteNews(): Flow<List<News>>
     suspend fun refreshNews(): Result<Unit>
 }

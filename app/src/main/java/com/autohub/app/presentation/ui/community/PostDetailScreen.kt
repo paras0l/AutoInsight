@@ -48,7 +48,7 @@ import com.autohub.app.presentation.viewmodel.PostDetailViewModel
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PostDetailScreen(
-    postId: Int,
+    postId: String,
     onNavigateBack: () -> Unit,
     viewModel: PostDetailViewModel = hiltViewModel()
 ) {

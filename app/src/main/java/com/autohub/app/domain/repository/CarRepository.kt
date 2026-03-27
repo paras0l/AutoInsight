@@ -5,13 +5,13 @@ import kotlinx.coroutines.flow.Flow
 
 interface CarRepository {
     fun getCarList(): Flow<List<Car>>
-    suspend fun getCarDetail(id: Int): Result<Car>
+    suspend fun getCarDetail(id: String): Result<Car>
     fun searchCars(
         level: String? = null,
         priceRange: Pair<Double, Double>? = null,
         energyType: String? = null
     ): Flow<List<Car>>
-    suspend fun toggleFavorite(id: Int): Result<Boolean>
+    suspend fun toggleFavorite(id: String): Result<Boolean>
     fun getFavoriteCars(): Flow<List<Car>>
     suspend fun refreshCars(): Result<Unit>
 }

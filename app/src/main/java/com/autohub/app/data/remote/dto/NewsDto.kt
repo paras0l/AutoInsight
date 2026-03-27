@@ -4,7 +4,7 @@ import com.google.gson.annotations.SerializedName
 
 data class NewsDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("title")
     val title: String,
     @SerializedName("summary")
@@ -12,7 +12,7 @@ data class NewsDto(
     @SerializedName("cover_url")
     val coverUrl: String?,
     @SerializedName("author_id")
-    val authorId: Int,
+    val authorId: String,
     @SerializedName("category")
     val category: String,
     @SerializedName("tags")

@@ -15,11 +15,11 @@ class MockCommunityRepository @Inject constructor() {
         emit(MockData.mockPostList)
     }
 
-    fun getPostById(id: Int): Flow<Post?> = flow {
+    fun getPostById(id: String): Flow<Post?> = flow {
         emit(MockData.getPostById(id))
     }
 
-    fun getPostsByUser(userId: Int): Flow<List<Post>> = flow {
+    fun getPostsByUser(userId: String): Flow<List<Post>> = flow {
         emit(MockData.mockPostList.filter { it.userId == userId })
     }
 
@@ -38,7 +38,7 @@ class MockCommunityRepository @Inject constructor() {
         return Result.success(newPost)
     }
 
-    suspend fun toggleLike(postId: Int): Result<Boolean> {
+    suspend fun toggleLike(postId: String): Result<Boolean> {
         val post = MockData.getPostById(postId)
         return if (post != null) {
             Result.success(!post.isLiked)

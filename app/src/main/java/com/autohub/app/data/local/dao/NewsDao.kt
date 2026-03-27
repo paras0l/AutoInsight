@@ -17,7 +17,7 @@ interface NewsDao {
     fun getNewsPagingSource(): PagingSource<Int, NewsEntity>
     
     @Query("SELECT * FROM news WHERE id = :id")
-    suspend fun getNewsById(id: Int): NewsEntity?
+    suspend fun getNewsById(id: String): NewsEntity?
     
     @Query("SELECT * FROM news WHERE is_favorite = 1 ORDER BY published_at DESC")
     fun getFavoriteNews(): Flow<List<NewsEntity>>
@@ -29,7 +29,7 @@ interface NewsDao {
     suspend fun insertAllNews(newsList: List<NewsEntity>)
     
     @Query("UPDATE news SET is_favorite = :isFavorite WHERE id = :id")
-    suspend fun updateFavoriteStatus(id: Int, isFavorite: Boolean)
+    suspend fun updateFavoriteStatus(id: String, isFavorite: Boolean)
     
     @Query("DELETE FROM news WHERE cached_at < :timestamp")
     suspend fun deleteOldNews(timestamp: Long)

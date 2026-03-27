@@ -4,15 +4,15 @@ import com.google.gson.annotations.SerializedName
 
 data class PostDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("user_id")
-    val userId: Int,
+    val userId: String,
     @SerializedName("content")
     val content: String,
     @SerializedName("images")
     val images: List<String>?,
     @SerializedName("topic_id")
-    val topicId: Int?,
+    val topicId: String?,
     @SerializedName("like_count")
     val likeCount: Int,
     @SerializedName("comment_count")
@@ -51,7 +51,7 @@ data class CreatePostRequest(
     @SerializedName("images")
     val images: List<String>?,
     @SerializedName("topic_id")
-    val topicId: Int?
+    val topicId: String?
 )
 
 data class PostDetailResponse(
@@ -65,15 +65,15 @@ data class PostDetailResponse(
 
 data class PostDetailDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("user_id")
-    val userId: Int,
+    val userId: String,
     @SerializedName("content")
     val content: String,
     @SerializedName("images")
     val images: List<String>?,
     @SerializedName("topic_id")
-    val topicId: Int?,
+    val topicId: String?,
     @SerializedName("like_count")
     val likeCount: Int,
     @SerializedName("comment_count")
@@ -90,11 +90,11 @@ data class PostDetailDto(
 
 data class CommentDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("post_id")
-    val postId: Int,
+    val postId: String,
     @SerializedName("user_id")
-    val userId: Int,
+    val userId: String,
     @SerializedName("content")
     val content: String,
     @SerializedName("created_at")

@@ -15,7 +15,7 @@ class MockCarRepository @Inject constructor() : CarRepository {
         emit(MockData.mockCarList)
     }
 
-    override suspend fun getCarDetail(id: Int): Result<Car> {
+    override suspend fun getCarDetail(id: String): Result<Car> {
         val car = MockData.getCarById(id)
         return if (car != null) {
             Result.success(car)
@@ -38,7 +38,7 @@ class MockCarRepository @Inject constructor() : CarRepository {
         emit(filtered)
     }
 
-    override suspend fun toggleFavorite(id: Int): Result<Boolean> {
+    override suspend fun toggleFavorite(id: String): Result<Boolean> {
         val car = MockData.getCarById(id)
         return if (car != null) {
             Result.success(!car.isFavorite)

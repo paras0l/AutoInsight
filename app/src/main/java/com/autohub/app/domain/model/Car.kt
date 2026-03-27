@@ -1,8 +1,8 @@
 package com.autohub.app.domain.model
 
 data class Car(
-    val id: Int,
-    val brandId: Int,
+    val id: String,
+    val brandId: String,
     val name: String,
     val level: String,
     val priceMin: Double,

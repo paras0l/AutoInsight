@@ -7,9 +7,9 @@ import androidx.room.PrimaryKey
 @Entity(tableName = "cars")
 data class CarEntity(
     @PrimaryKey
-    val id: Int,
+    val id: String,
     @ColumnInfo(name = "brand_id")
-    val brandId: Int,
+    val brandId: String,
     @ColumnInfo(name = "name")
     val name: String,
     @ColumnInfo(name = "level")
@@ -31,7 +31,7 @@ data class CarEntity(
 @Entity(tableName = "car_brands")
 data class CarBrandEntity(
     @PrimaryKey
-    val id: Int,
+    val id: String,
     @ColumnInfo(name = "name")
     val name: String,
     @ColumnInfo(name = "logo_url")
@@ -45,9 +45,9 @@ data class CarBrandEntity(
 @Entity(tableName = "car_details")
 data class CarDetailEntity(
     @PrimaryKey
-    val id: Int,
+    val id: String,
     @ColumnInfo(name = "brand_id")
-    val brandId: Int,
+    val brandId: String,
     @ColumnInfo(name = "name")
     val name: String,
     @ColumnInfo(name = "level")

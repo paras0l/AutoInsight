@@ -18,13 +18,13 @@ interface PostDao {
     fun getPostsPagingSource(): PagingSource<Int, PostEntity>
     
     @Query("SELECT * FROM posts WHERE id = :id")
-    suspend fun getPostById(id: Int): PostEntity?
+    suspend fun getPostById(id: String): PostEntity?
     
     @Query("SELECT * FROM posts WHERE user_id = :userId ORDER BY created_at DESC")
-    fun getPostsByUser(userId: Int): Flow<List<PostEntity>>
+    fun getPostsByUser(userId: String): Flow<List<PostEntity>>
     
     @Query("SELECT * FROM posts WHERE topic_id = :topicId ORDER BY created_at DESC")
-    fun getPostsByTopic(topicId: Int): Flow<List<PostEntity>>
+    fun getPostsByTopic(topicId: String): Flow<List<PostEntity>>
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertPost(post: PostEntity)
@@ -33,7 +33,7 @@ interface PostDao {
     suspend fun insertAllPosts(posts: List<PostEntity>)
     
     @Query("UPDATE posts SET is_liked = :isLiked, like_count = :likeCount WHERE id = :id")
-    suspend fun updateLikeStatus(id: Int, isLiked: Boolean, likeCount: Int)
+    suspend fun updateLikeStatus(id: String, isLiked: Boolean, likeCount: Int)
     
     @Query("DELETE FROM posts WHERE cached_at < :timestamp")
     suspend fun deleteOldPosts(timestamp: Long)
@@ -45,10 +45,10 @@ interface PostDao {
 @Dao
 interface CommentDao {
     @Query("SELECT * FROM comments WHERE post_id = :postId ORDER BY created_at DESC")
-    fun getCommentsByPost(postId: Int): Flow<List<CommentEntity>>
+    fun getCommentsByPost(postId: String): Flow<List<CommentEntity>>
     
     @Query("SELECT * FROM comments WHERE id = :id")
-    suspend fun getCommentById(id: Int): CommentEntity?
+    suspend fun getCommentById(id: String): CommentEntity?
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertComment(comment: CommentEntity)
@@ -57,7 +57,7 @@ interface CommentDao {
     suspend fun insertAllComments(comments: List<CommentEntity>)
     
     @Query("DELETE FROM comments WHERE post_id = :postId")
-    suspend fun deleteCommentsByPost(postId: Int)
+    suspend fun deleteCommentsByPost(postId: String)
     
     @Query("DELETE FROM comments WHERE cached_at < :timestamp")
     suspend fun deleteOldComments(timestamp: Long)

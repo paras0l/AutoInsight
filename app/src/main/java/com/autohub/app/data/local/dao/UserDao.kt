@@ -13,7 +13,7 @@ interface UserDao {
     fun getCurrentUser(): Flow<UserEntity?>
     
     @Query("SELECT * FROM users WHERE id = :id")
-    suspend fun getUserById(id: Int): UserEntity?
+    suspend fun getUserById(id: String): UserEntity?
     
     @Query("SELECT * FROM users ORDER BY id DESC")
     fun getAllUsers(): Flow<List<UserEntity>>
@@ -25,7 +25,7 @@ interface UserDao {
     suspend fun clearCurrentUser()
     
     @Query("DELETE FROM users WHERE id = :id")
-    suspend fun deleteUser(id: Int)
+    suspend fun deleteUser(id: String)
     
     @Query("DELETE FROM users")
     suspend fun deleteAllUsers()

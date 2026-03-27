@@ -7,15 +7,15 @@ import androidx.room.PrimaryKey
 @Entity(tableName = "posts")
 data class PostEntity(
     @PrimaryKey
-    val id: Int,
+    val id: String,
     @ColumnInfo(name = "user_id")
-    val userId: Int,
+    val userId: String,
     @ColumnInfo(name = "content")
     val content: String,
     @ColumnInfo(name = "images")
     val images: String?, // Stored as JSON string
     @ColumnInfo(name = "topic_id")
-    val topicId: Int?,
+    val topicId: String?,
     @ColumnInfo(name = "like_count")
     val likeCount: Int,
     @ColumnInfo(name = "comment_count")
@@ -35,11 +35,11 @@ data class PostEntity(
 @Entity(tableName = "comments")
 data class CommentEntity(
     @PrimaryKey
-    val id: Int,
+    val id: String,
     @ColumnInfo(name = "post_id")
-    val postId: Int,
+    val postId: String,
     @ColumnInfo(name = "user_id")
-    val userId: Int,
+    val userId: String,
     @ColumnInfo(name = "content")
     val content: String,
     @ColumnInfo(name = "created_at")

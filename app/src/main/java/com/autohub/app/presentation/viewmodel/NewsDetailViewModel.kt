@@ -18,7 +18,7 @@ class NewsDetailViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle
 ) : ViewModel() {
 
-    private val newsId: Int = savedStateHandle["newsId"] ?: 0
+    private val newsId: String = savedStateHandle["newsId"] ?: 0
 
     private val _uiState = MutableStateFlow(NewsDetailUiState())
     val uiState: StateFlow<NewsDetailUiState> = _uiState.asStateFlow()

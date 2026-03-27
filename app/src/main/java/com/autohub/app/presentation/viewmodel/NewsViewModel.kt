@@ -27,7 +27,7 @@ class NewsViewModel @Inject constructor(
     private val _uiState = MutableStateFlow(NewsUiState())
     val uiState: StateFlow<NewsUiState> = _uiState.asStateFlow()
 
-    fun loadNewsDetail(newsId: Int) {
+    fun loadNewsDetail(newsId: String) {
         viewModelScope.launch {
             _uiState.value = _uiState.value.copy(isLoading = true)
             getNewsDetailUseCase(newsId)

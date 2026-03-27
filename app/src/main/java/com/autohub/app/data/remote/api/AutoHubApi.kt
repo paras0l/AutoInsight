@@ -33,7 +33,7 @@ interface AutoHubApi {
 
     @GET("news/{id}")
     suspend fun getNewsDetail(
-        @Path("id") id: Int
+        @Path("id") id: String
     ): Response<NewsDto>
 
     @GET("news/search")
@@ -55,7 +55,7 @@ interface AutoHubApi {
 
     @GET("cars/{id}")
     suspend fun getCarDetail(
-        @Path("id") id: Int
+        @Path("id") id: String
     ): Response<CarDetailResponse>
 
     @GET("cars/brands")
@@ -63,7 +63,7 @@ interface AutoHubApi {
 
     @GET("cars/brand/{brandId}")
     suspend fun getCarsByBrand(
-        @Path("brandId") brandId: Int,
+        @Path("brandId") brandId: String,
         @Query("page") page: Int,
         @Query("pageSize") pageSize: Int = 20
     ): Response<CarListResponse>
@@ -79,7 +79,7 @@ interface AutoHubApi {
 
     @GET("user/{id}")
     suspend fun getUserById(
-        @Path("id") id: Int
+        @Path("id") id: String
     ): Response<UserResponse>
 
     @PUT("user/profile")
@@ -97,7 +97,7 @@ interface AutoHubApi {
 
     @GET("posts/{id}")
     suspend fun getPostDetail(
-        @Path("id") id: Int
+        @Path("id") id: String
     ): Response<PostDetailResponse>
 
     @POST("posts/create")
@@ -107,19 +107,19 @@ interface AutoHubApi {
 
     @GET("posts/user/{userId}")
     suspend fun getPostsByUser(
-        @Path("userId") userId: Int,
+        @Path("userId") userId: String,
         @Query("page") page: Int,
         @Query("pageSize") pageSize: Int = 20
     ): Response<PostListResponse>
 
     @POST("posts/{id}/like")
     suspend fun likePost(
-        @Path("id") id: Int
+        @Path("id") id: String
     ): Response<PostDetailResponse>
 
     @POST("posts/{id}/comment")
     suspend fun createComment(
-        @Path("id") postId: Int,
+        @Path("id") postId: String,
         @Body request: CreateCommentRequest
     ): Response<CommentDto>
 }

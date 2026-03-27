@@ -24,7 +24,7 @@ class NewsRepositoryImpl @Inject constructor(
         }
     }
 
-    override suspend fun getNewsDetail(id: Int): Result<News> {
+    override suspend fun getNewsDetail(id: String): Result<News> {
         return try {
             val response = api.getNewsDetail(id)
             if (response.isSuccessful) {
@@ -44,7 +44,7 @@ class NewsRepositoryImpl @Inject constructor(
         emit(emptyList())
     }
 
-    override suspend fun toggleFavorite(id: Int): Result<Boolean> {
+    override suspend fun toggleFavorite(id: String): Result<Boolean> {
         return try {
             val news = newsDao.getNewsById(id)
             val newStatus = !(news?.isFavorite ?: false)

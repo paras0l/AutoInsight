@@ -14,13 +14,13 @@ class GetNewsListUseCase @Inject constructor(
 class GetNewsDetailUseCase @Inject constructor(
     private val newsRepository: NewsRepository
 ) {
-    suspend operator fun invoke(id: Int) = newsRepository.getNewsDetail(id)
+    suspend operator fun invoke(id: String) = newsRepository.getNewsDetail(id)
 }
 
 class ToggleNewsFavoriteUseCase @Inject constructor(
     private val newsRepository: NewsRepository
 ) {
-    suspend operator fun invoke(id: Int) = newsRepository.toggleFavorite(id)
+    suspend operator fun invoke(id: String) = newsRepository.toggleFavorite(id)
 }
 
 class GetFavoriteNewsUseCase @Inject constructor(

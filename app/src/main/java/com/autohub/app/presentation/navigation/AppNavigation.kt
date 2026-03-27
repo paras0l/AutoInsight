@@ -44,10 +44,10 @@ sealed class Screen(val route: String) {
     object Login : Screen("login")
 
     companion object {
-        fun newsDetail(newsId: Int) = "news/$newsId"
+        fun newsDetail(newsId: String) = "news/$newsId"
         fun carDetail(carId: Int) = "car/$carId"
         fun carAR(carId: Int) = "car/$carId/ar"
-        fun postDetail(postId: Int) = "post/$postId"
+        fun postDetail(postId: String) = "post/$postId"
     }
 }
 
@@ -84,7 +84,7 @@ fun AppNavigation(navController: NavHostController) {
         }
         composable(
             route = Screen.NewsDetail.route,
-            arguments = listOf(navArgument("newsId") { type = NavType.IntType })
+            arguments = listOf(navArgument("newsId") { type = NavType.StringType })
         ) {
             NewsDetailScreen(
                 newsId = it.arguments?.getInt("newsId") ?: 0,
@@ -116,7 +116,7 @@ fun AppNavigation(navController: NavHostController) {
         }
         composable(
             route = Screen.CarDetail.route,
-            arguments = listOf(navArgument("carId") { type = NavType.IntType })
+            arguments = listOf(navArgument("carId") { type = NavType.StringType })
         ) {
             val carId = it.arguments?.getInt("carId") ?: 0
             CarDetailScreen(
@@ -127,7 +127,7 @@ fun AppNavigation(navController: NavHostController) {
         }
         composable(
             route = Screen.CarAR.route,
-            arguments = listOf(navArgument("carId") { type = NavType.IntType })
+            arguments = listOf(navArgument("carId") { type = NavType.StringType })
         ) {
             CarARScreen(
                 onNavigateBack = { navController.popBackStack() },
@@ -149,7 +149,7 @@ fun AppNavigation(navController: NavHostController) {
         }
         composable(
             route = Screen.PostDetail.route,
-            arguments = listOf(navArgument("postId") { type = NavType.IntType })
+            arguments = listOf(navArgument("postId") { type = NavType.StringType })
         ) {
             PostDetailScreen(
                 postId = it.arguments?.getInt("postId") ?: 0,

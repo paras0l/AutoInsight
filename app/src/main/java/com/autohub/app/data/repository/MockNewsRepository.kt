@@ -15,7 +15,7 @@ class MockNewsRepository @Inject constructor() : NewsRepository {
         emit(MockData.mockNewsList)
     }
 
-    override suspend fun getNewsDetail(id: Int): Result<News> {
+    override suspend fun getNewsDetail(id: String): Result<News> {
         val news = MockData.getNewsById(id)
         return if (news != null) {
             Result.success(news)
@@ -28,7 +28,7 @@ class MockNewsRepository @Inject constructor() : NewsRepository {
         emit(MockData.searchNews(keyword))
     }
 
-    override suspend fun toggleFavorite(id: Int): Result<Boolean> {
+    override suspend fun toggleFavorite(id: String): Result<Boolean> {
         val news = MockData.getNewsById(id)
         return if (news != null) {
             Result.success(!news.isFavorite)

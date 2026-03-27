@@ -18,7 +18,7 @@ class PostDetailViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle
 ) : ViewModel() {
 
-    private val postId: Int = savedStateHandle["postId"] ?: 0
+    private val postId: String = savedStateHandle["postId"] ?: 0
 
     private val _uiState = MutableStateFlow(PostDetailUiState())
     val uiState: StateFlow<PostDetailUiState> = _uiState.asStateFlow()

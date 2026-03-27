@@ -14,7 +14,7 @@ class GetCarListUseCase @Inject constructor(
 class GetCarDetailUseCase @Inject constructor(
     private val carRepository: CarRepository
 ) {
-    suspend operator fun invoke(id: Int) = carRepository.getCarDetail(id)
+    suspend operator fun invoke(id: String) = carRepository.getCarDetail(id)
 }
 
 class SearchCarsUseCase @Inject constructor(
@@ -30,5 +30,5 @@ class SearchCarsUseCase @Inject constructor(
 class ToggleCarFavoriteUseCase @Inject constructor(
     private val carRepository: CarRepository
 ) {
-    suspend operator fun invoke(id: Int) = carRepository.toggleFavorite(id)
+    suspend operator fun invoke(id: String) = carRepository.toggleFavorite(id)
 }

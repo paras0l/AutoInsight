@@ -19,10 +19,10 @@ interface CarDao {
     fun getCarsPagingSource(): PagingSource<Int, CarEntity>
     
     @Query("SELECT * FROM cars WHERE id = :id")
-    suspend fun getCarById(id: Int): CarEntity?
+    suspend fun getCarById(id: String): CarEntity?
     
     @Query("SELECT * FROM cars WHERE brand_id = :brandId ORDER BY id DESC")
-    fun getCarsByBrand(brandId: Int): Flow<List<CarEntity>>
+    fun getCarsByBrand(brandId: String): Flow<List<CarEntity>>
     
     @Query("SELECT * FROM cars WHERE level = :level ORDER BY id DESC")
     fun getCarsByLevel(level: String): Flow<List<CarEntity>>
@@ -58,7 +58,7 @@ interface CarDao {
     suspend fun insertAllCars(cars: List<CarEntity>)
     
     @Query("UPDATE cars SET is_favorite = :isFavorite WHERE id = :id")
-    suspend fun updateFavoriteStatus(id: Int, isFavorite: Boolean)
+    suspend fun updateFavoriteStatus(id: String, isFavorite: Boolean)
     
     @Query("DELETE FROM cars WHERE cached_at < :timestamp")
     suspend fun deleteOldCars(timestamp: Long)
@@ -76,7 +76,7 @@ interface CarBrandDao {
     fun getBrandsByInitial(initial: String): Flow<List<CarBrandEntity>>
     
     @Query("SELECT * FROM car_brands WHERE id = :id")
-    suspend fun getBrandById(id: Int): CarBrandEntity?
+    suspend fun getBrandById(id: String): CarBrandEntity?
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertBrand(brand: CarBrandEntity)
@@ -91,13 +91,13 @@ interface CarBrandDao {
 @Dao
 interface CarDetailDao {
     @Query("SELECT * FROM car_details WHERE id = :id")
-    suspend fun getCarDetailById(id: Int): CarDetailEntity?
+    suspend fun getCarDetailById(id: String): CarDetailEntity?
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertCarDetail(carDetail: CarDetailEntity)
     
     @Query("UPDATE car_details SET is_favorite = :isFavorite WHERE id = :id")
-    suspend fun updateFavoriteStatus(id: Int, isFavorite: Boolean)
+    suspend fun updateFavoriteStatus(id: String, isFavorite: Boolean)
     
     @Query("DELETE FROM car_details WHERE cached_at < :timestamp")
     suspend fun deleteOldCarDetails(timestamp: Long)

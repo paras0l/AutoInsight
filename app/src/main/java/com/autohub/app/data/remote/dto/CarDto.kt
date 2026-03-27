@@ -4,9 +4,9 @@ import com.google.gson.annotations.SerializedName
 
 data class CarDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("brand_id")
-    val brandId: Int,
+    val brandId: String,
     @SerializedName("name")
     val name: String,
     @SerializedName("level")
@@ -45,7 +45,7 @@ data class CarListData(
 
 data class CarBrandDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("name")
     val name: String,
     @SerializedName("logo_url")
@@ -65,9 +65,9 @@ data class CarBrandListResponse(
 
 data class CarDetailDto(
     @SerializedName("id")
-    val id: Int,
+    val id: String,
     @SerializedName("brand_id")
-    val brandId: Int,
+    val brandId: String,
     @SerializedName("name")
     val name: String,
     @SerializedName("level")

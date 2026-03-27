@@ -7,7 +7,7 @@ import androidx.room.PrimaryKey
 @Entity(tableName = "news")
 data class NewsEntity(
     @PrimaryKey
-    val id: Int,
+    val id: String,
     @ColumnInfo(name = "title")
     val title: String,
     @ColumnInfo(name = "summary")
@@ -15,7 +15,7 @@ data class NewsEntity(
     @ColumnInfo(name = "cover_url")
     val coverUrl: String?,
     @ColumnInfo(name = "author_id")
-    val authorId: Int,
+    val authorId: String,
     @ColumnInfo(name = "category")
     val category: String,
     @ColumnInfo(name = "tags")

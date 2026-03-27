@@ -43,7 +43,7 @@ import com.autohub.app.presentation.viewmodel.NewsDetailViewModel
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun NewsDetailScreen(
-    newsId: Int,
+    newsId: String,
     onNavigateBack: () -> Unit,
     viewModel: NewsDetailViewModel = hiltViewModel()
 ) {

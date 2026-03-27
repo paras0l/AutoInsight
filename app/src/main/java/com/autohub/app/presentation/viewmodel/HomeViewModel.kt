@@ -24,7 +24,7 @@ class HomeViewModel @Inject constructor(
     private val _uiState = MutableStateFlow(HomeUiState())
     val uiState: StateFlow<HomeUiState> = _uiState.asStateFlow()
 
-    fun toggleFavorite(newsId: Int) {
+    fun toggleFavorite(newsId: String) {
         viewModelScope.launch {
             toggleNewsFavoriteUseCase(newsId)
                 .onSuccess { }
